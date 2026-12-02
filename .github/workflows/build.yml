@@ -11,7 +11,7 @@ on:
 
 env:
   DOTNET_VERSION: 10.0.x
-  PROJECT_PATH: ../Lab04.csproj
+  PROJECT_PATH: ./Lab04.csproj
 
 jobs:
   build:
