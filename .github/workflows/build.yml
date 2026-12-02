@@ -35,16 +35,6 @@ jobs:
         run: dotnet restore "$PROJECT_PATH"
       - name: Build project
         shell: bash
-      - name: Publish project
-        shell: bash
-        run: dotnet publish "$PROJECT_PATH" --configuration Release --no-restore --output ./artifacts/app
-      - name: Upload build artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: app-${{ github.sha }}
-          path: ./artifacts/app
-          if-no-files-found: error
-          retention-days: 7
         run: dotnet build "$PROJECT_PATH" --configuration Release --no-restore
       - name: Run project
         shell: bash
