@@ -1,4 +1,6 @@
 # Continuous Integration Practice Project
+[![Build](https://github.com/KopernikBB95/Lab04_WARP/actions/workflows/build.yml/badge.svg)](https://github.com/KopernikBB95/Lab04_WARP/actions/workflows/build.yml)
+
 Hello World Program used to practice continuous integration.
 
 ## Target program
